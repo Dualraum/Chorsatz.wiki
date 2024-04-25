@@ -19,3 +19,8 @@ The following types of chords are supported:
 | Augmented seventh chord | Initial tone + 'dim7' | | Caug7, Esaug7 |
 | Major Triad with Sixte ajoutée | Initial tone + '6' | | A6, Cis6 |
 | Minor Triad with Sixte ajoutée | Initial tone + 'm7' | | Em7, Gesm7 |
+
+The valid initial tones are `C, G, D, A, E, H, Fis, Cis, Gis, Dis, Ais, F, B, Es, As, Des, Ges`.
+
+Additionally, the base note of a chord can be fixed by a slash `/` and the desired base note the the end of the chord, e.g. `Ddim/E`.
+The bass note does not neccessarily need to be contained in the chord (but you probably want it to).
