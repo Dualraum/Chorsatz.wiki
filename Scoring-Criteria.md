@@ -11,8 +11,8 @@ For each chord, the absolute distance between these voices is added to the score
 
 ### Disincentivize extreme initial notes
 We want to prevent the soprano and bass from having to high starting notes.
-If the soprano is above a (customizable) threshhold of `c''` / `c2`, a malus is applied to the total score.
-Similar, if the bass is above a (customizable) threshhold of `c` / `a0`, a malus is applied to the total score.
+If the soprano is above a (customizable) threshhold of `#c''` / `Cs2`, a malus is applied to the total score.
+Similar, if the bass is above a (customizable) threshhold of `#a` / `As0`, a malus is applied to the total score.
 
 *Default malus*: `1.2`, scaled by the length of the input series (`-1`, i.e. the number of pairs of consecutive chords) so this malus does not get dominated in longer progressions.
 
