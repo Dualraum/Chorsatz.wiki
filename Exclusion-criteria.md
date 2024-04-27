@@ -13,10 +13,10 @@ see also [[Note Output Format]].
 
 ### Neighboring voices difference
 The difference within a chord of may not exceed
- - a sixth between soprano and alto
- - a sixth between alto and tenor
+ - a seventh between soprano and alto
+ - a seventh between alto and tenor
  - a tenth between tenor and bass
- - an eigth plus a fifth between soprano and bass
+ - a 21th, i.e. two octaves and a fifth, between soprano and bass
 
 ## Within two consecutive chords
 
@@ -35,7 +35,7 @@ You may specify wich distances of parallels must be excluded here, if any.
 If two consecutive chords share not note, then all three upper voices must move in the opposite direction of the bass voice.
 
 ### Limiting Jumps
-Soprano, alto and tenor may not move more then one sixth from one chord to the next, and the bass voice must not move more than one eight.
+Soprano, alto and tenor may not move more then one sixth from one chord to the next, and the bass voice must not move more than one octave.
 
 ## Customization
 All exclusion criteria can be enabled, disabled or have their values modified in the respective tab of the Options panel.
