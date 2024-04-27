@@ -1,6 +1,6 @@
-Currently, Chorsatz supports only German input (and output).
-The following types of chords are supported:
+Chorsatz supports chord input in both English and German notations:
 
+## Supported Chord types
 
 | Type  | Format | Example (US) | Example (DE) |
 | ------------- | ------------- | ------------- | ------------- |
@@ -20,11 +20,15 @@ The following types of chords are supported:
 | Major Triad with Sixte ajoutée | Initial tone + '6' | A6, Cs6 | A6, Cis6 |
 | Minor Triad with Sixte ajoutée | Initial tone + 'm7' | Ef7, Gfm7 | Em7, Gesm7 |
 
-The valid initial tones are
+## Supported base notes
+
+The valid initial notes are
  - **English**: `C, G, D, A, E, B, Fs, Cs, Gs, Ds, As, F, Hf, Ef, Af, Df, Gf` where a postfixed `s` indicates a sharp note and an `f` a flat one.
  - **German**: `C, G, D, A, E, H, Fis, Cis, Gis, Dis, Ais, F, B, Es, As, Des, Ges`.
 
 All inputs are case insensitive!
+
+## Manual base note
 
 Additionally, the base note of a chord can be fixed by a slash `/` and the desired base note the the end of the chord, e.g. `Ddim/E`.
 The bass note does not neccessarily need to be contained in the chord (but you probably want it to).
