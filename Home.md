@@ -29,7 +29,7 @@ All of these series are then scored according the the [[Scoring criteria]] and d
 
 Both the exclusion criteria and the weights of the scoring criteria can be freely adjusted and toggled in the Options tab.
 
-### :check: Correctness
+### :ballot_box_with_check: Correctness
 
 Chorsatz does not claim to always yield a perfect or even good and certainly not creative SATB-sheet.
 The rules above only guarantee that a rule conforming and valid progression is created.
