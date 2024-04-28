@@ -14,8 +14,8 @@ The exact syntax on how to specify your desired chords is described in [[Chord i
 ## :chart_with_upwards_trend: Generation Algorithm
 
 In each time slot, the notes of the quadrain need to be assigned to the voices.
-In the case of a quadrain, there are 24 different possibilities, and in the event of a triad one note is duplicated for the base for a total of 18 possibilities.
-Of course, if you manually specify a base note (see [[Chord input syntax#manual base note]]), the number of possibilities goes down a bit.
+In the case of a quadrain, there are 24 different possibilities, and in the event of a triad one note is duplicated for the bass for a total of 18 possibilities.
+Of course, if you manually specify a bass note (see [[Chord input syntax#manual bass note]]), the number of possibilities goes down a bit.
 On the other hand, there are often multplice choices for the pitch of a note even within a voice (for example, there are two Cs in soprano) which increases the number of possible choices each step.
 
 The programm then builds a tree out of all of these choices with number of levels equal to the number of chords specified.
