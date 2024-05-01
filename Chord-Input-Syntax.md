@@ -2,7 +2,7 @@ Chorsatz supports chord input in both English and German notations:
 
 ## Supported Chord types
 
-| Type  | Format | Example (US) | Example (DE) |
+| Type  | Format | Example (English) | Example (German/Deutsch) |
 | ------------- | ------------- | ------------- | ------------- |
 | Major Triad | Initial note | D, Ds | D, Dis |
 | Minor Triad | Initial note + 'm' | Gf, Dsm | Gm, Dism |
