@@ -26,9 +26,9 @@ The valid initial notes are
  - **English**: `C, G, D, A, E, B, Fs, Cs, Gs, Ds, As, F, Hf, Ef, Af, Df, Gf` where a postfixed `s` indicates a sharp note and an `f` a flat one.
  - **German**: `C, G, D, A, E, H, Fis, Cis, Gis, Dis, Ais, F, B, Es, As, Des, Ges`.
 
-All inputs are case insensitive!
+All inputs are case insensitive! Chords have to be separated by spaces, commas or semicolons.
 
 ## Manual bass note
 
-Additionally, the bass note of a chord can be fixed by a slash `/` and the desired base note the the end of the chord, e.g. `Ddim/E`.
+Additionally, the bass note of a chord can be manually by a slash `/` and the desired bass note the the end of the chord, e.g. `Ddim/E`.
 The bass note does not neccessarily need to be contained in the chord (but you probably want it to).
