@@ -18,7 +18,7 @@ Chorsatz supports chord input in both English and German notations:
 | Diminished seventh chord | Initial note + 'dim7' | Ddim7, Asdim7 | Ddim7, Aisdim7 |
 | Augmented seventh chord | Initial note + 'dim7' | Caug7, Efaug7 | Caug7, Esaug7 |
 | Major Triad with Sixte ajoutée | Initial note + '6' | A6, Cs6 | A6, Cis6 |
-| Minor Triad with Sixte ajoutée | Initial note + 'm7' | Ef7, Gfm7 | Em7, Gesm7 |
+| Minor Triad with Sixte ajoutée | Initial note + 'm7' | Em7, Gfm7 | Em7, Gesm7 |
 
 ## Supported base notes
 
